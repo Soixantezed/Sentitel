@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L03 · Initiales 1</title>
+<meta name="claude:search" content="Page audio de la leçon 3 de mandarin : les initiales b p m f d t n l g k h, et la différence entre consonnes avec souffle (p, t, k) et sans souffle (b, d, g). On touche une carte pour entendre le mot lu par la voix chinoise de l'appareil, on regarde le test de la feuille de papier, puis on s'entraîne à reconnaître le souffle à l'oreille.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Noto+Sans+SC:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: patient, clair, un prof qui montre au tableau
+   IDEA: le test de la feuille de papier devant la bouche, utilisé en cours de phonétique
+   PICTURE: trois paires b/p, d/t, g/k ; la feuille reste droite ou s'envole avec le souffle
+   COLOUR and TYPE: blanc, encre profonde ; bleu = sans souffle, rouge = avec souffle ; Figtree + Noto Sans SC
+   LAYOUT: titre, schéma des paires, cartes des 11 initiales, phrases, test d'oreille */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#141a22,#eef1f5);--soft:light-dark(#5b6470,#a7b0bb);--line:light-dark(#d9dde3,#2f3741);--card:light-dark(#f5f6f8,#182029);--paper:light-dark(#ffffff,#e9edf2);
+--no:#2f62d6;--yes:#e0302a;--oth:#1f9d55}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:auto}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0 0 8px;text-wrap:balance;font-weight:800}
+h2{font-size:24px;margin:0 0 6px}
+p{max-width:68ch;margin:0 0 12px}.soft{color:var(--soft)}
+.zh{font-family:"Noto Sans SC",sans-serif}
+.fig{position:relative;height:clamp(260px,40vw,360px);background:var(--card);border-radius:18px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0}
+button{font:inherit;font-weight:600;min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:focus-visible{outline:3px solid var(--no);outline-offset:2px}
+button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.c{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:14px 16px;border-radius:16px;border:0;border-top:6px solid var(--k);background:var(--card)}
+.c .big{font-size:40px;font-weight:800;line-height:1;color:var(--k)}
+.c .h{font-size:30px;line-height:1.15;font-family:"Noto Sans SC",sans-serif;font-weight:700}
+.c .p{font-size:18px;font-weight:800;color:var(--k)}
+.c .f{font-weight:400;color:var(--soft);font-size:15px}
+.c.play{box-shadow:0 0 0 3px var(--k)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 0;font-size:15px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:6px;vertical-align:-2px}
+.warn{display:none;background:light-dark(#fff3e0,#2b2112);border-radius:12px;padding:12px 16px;margin-top:12px}
+.quiz{background:var(--card);border-radius:18px;padding:20px}
+#res{min-height:28px;font-weight:600;font-size:18px}
+#score{color:var(--soft)}
+@media(prefers-reduced-motion:reduce){.c.play{box-shadow:none}}
+</style>
+</head>
+<body>
+<header class="band">
+<h1>Leçon 3 · b p m f · d t n l · g k h</h1>
+<p class="soft">Le piège : en chinois, <b>b</b> n'est pas notre « b ». La vraie différence entre b et p, c'est le <b>souffle</b>. Mets une feuille de papier devant ta bouche : elle bouge pour p, t, k, et reste droite pour b, d, g.</p>
+<div class="bar" role="group" aria-label="Réglages">
+<span>Vitesse :</span>
+<button id="slow" class="on" type="button">Lente</button>
+<button id="norm" type="button">Normale</button>
+</div>
+<div class="warn" id="warn">Pas de voix chinoise trouvée sur cet appareil. Pour en ajouter une : <b>iPhone</b> Réglages → Accessibilité → Contenu énoncé → Voix → Chinois (Mandarin) ; <b>Android</b> Paramètres → Synthèse vocale → Langue → Chinois.</div>
+<div class="fig"><svg id="svg" role="img" aria-label="Test de la feuille : la feuille reste droite pour b, d, g et se plie avec le souffle pour p, t, k"></svg></div>
+<div class="legend"><span><i style="background:var(--no)"></i>sans souffle : b d g (≈ « p t k » français, tout doux)</span><span><i style="background:var(--yes)"></i>avec souffle : p t k (un « h » d'air juste après)</span><span><i style="background:var(--oth)"></i>comme en français, sauf h</span></div>
+</header>
+
+<section class="band">
+<h2>Les 11 initiales</h2>
+<p class="soft">Touche une carte pour entendre le mot d'exemple.</p>
+<div class="grid" id="ini"></div>
+</section>
+
+<section class="band">
+<h2>À dire à voix haute</h2>
+<div class="grid" id="sent"></div>
+</section>
+
+<section class="band">
+<div class="quiz">
+<h2>Test d'oreille : avec ou sans souffle ?</h2>
+<p class="soft">Touche « Écouter », puis dis si le mot commence avec ou sans souffle.</p>
+<div class="bar"><button id="go" type="button">▶ Écouter</button>
+<button class="ans" data-a="0" type="button">Sans souffle (b d g)</button><button class="ans" data-a="1" type="button">Avec souffle (p t k)</button></div>
+<div id="res" aria-live="polite"></div><div id="score"></div>
+</div>
+</section>
+
+<script>
+{
+const I=[
+ {i:'b',k:'no',d:'« p » sans souffle',h:'八',p:'bā',f:'huit'},
+ {i:'p',k:'yes',d:'« p » + souffle',h:'朋友',p:'péngyou',f:'ami'},
+ {i:'m',k:'oth',d:'comme en français',h:'妈妈',p:'māma',f:'maman'},
+ {i:'f',k:'oth',d:'comme en français',h:'飞机',p:'fēijī',f:'avion'},
+ {i:'d',k:'no',d:'« t » sans souffle',h:'大',p:'dà',f:'grand'},
+ {i:'t',k:'yes',d:'« t » + souffle',h:'他',p:'tā',f:'il, lui'},
+ {i:'n',k:'oth',d:'comme en français',h:'你',p:'nǐ',f:'tu'},
+ {i:'l',k:'oth',d:'comme en français',h:'六',p:'liù',f:'six'},
+ {i:'g',k:'no',d:'« k » sans souffle',h:'个',p:'gè',f:'classificateur'},
+ {i:'k',k:'yes',d:'« k » + souffle',h:'看',p:'kàn',f:'regarder'},
+ {i:'h',k:'oth',d:'« r » raclé au fond de la gorge, doux',h:'好',p:'hǎo',f:'bien'}];
+const S=[
+ {h:'爸爸',p:'bàba',f:'papa',k:'no'},{h:'他看。',p:'Tā kàn.',f:'Il regarde.',k:'yes'},
+ {h:'很冷',p:'hěn lěng',f:'très froid',k:'oth'},{h:'朋友来。',p:'Péngyou lái.',f:'L\'ami vient.',k:'yes'},
+ {h:'大狗',p:'dà gǒu',f:'un grand chien',k:'no'}];
+const Q=[{h:'八',p:'bā',a:0,f:'huit'},{h:'爸爸',p:'bàba',a:0,f:'papa'},{h:'大',p:'dà',a:0,f:'grand'},{h:'多',p:'duō',a:0,f:'beaucoup'},
+ {h:'个',p:'gè',a:0,f:'classificateur'},{h:'狗',p:'gǒu',a:0,f:'chien'},{h:'朋友',p:'péngyou',a:1,f:'ami'},{h:'苹果',p:'píngguǒ',a:1,f:'pomme'},
+ {h:'他',p:'tā',a:1,f:'il'},{h:'看',p:'kàn',a:1,f:'regarder'},{h:'开',p:'kāi',a:1,f:'ouvrir'}];
+let rate=0.6,voice=null,cur=null,ok=0,n=0;
+const $=id=>document.getElementById(id);
+function pickVoice(){const v=speechSynthesis.getVoices();voice=v.find(x=>/zh[-_]CN/i.test(x.lang))||v.find(x=>/^zh/i.test(x.lang))||null;
+ $('warn').style.display=(v.length&&!voice)?'block':'none'}
+if('speechSynthesis'in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}else $('warn').style.display='block';
+function say(txt){if(!('speechSynthesis'in window))return;
+ try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang=voice?voice.lang:'zh-CN';if(voice)u.voice=voice;u.rate=rate;speechSynthesis.speak(u)}catch(e){}}
+function flash(el){el.classList.add('play');setTimeout(()=>el.classList.remove('play'),700)}
+function bind(box,list){box.onclick=e=>{const b=e.target.closest('.c');if(!b)return;flash(b);say(list[b.dataset.i].h)}}
+
+$('ini').innerHTML=I.map((x,i)=>`<button type="button" class="c" style="--k:var(--${x.k})" data-i="${i}">
+ <span class="big">${x.i}</span><span class="f">${x.d}</span><span class="h">${x.h}</span><span class="p">${x.p}</span><span class="f">« ${x.f} »</span></button>`).join('');
+$('sent').innerHTML=S.map((x,i)=>`<button type="button" class="c" style="--k:var(--${x.k})" data-i="${i}">
+ <span class="h">${x.h}</span><span class="p">${x.p}</span><span class="f">« ${x.f} »</span></button>`).join('');
+bind($('ini'),I);bind($('sent'),S);
+
+const P=[['b','p','八','朋友'],['d','t','大','他'],['g','k','个','看']];
+const svg=$('svg');
+function draw(){const w=svg.clientWidth,h=svg.clientHeight,sm=w<520,cw=w/3;let s='';
+ P.forEach((pr,k)=>{const x0=k*cw;
+  [0,1].forEach(j=>{const cx=x0+cw*(j?0.72:0.28),base=h-(sm?56:64),ph=sm?84:110,top=base-ph,col=j?'var(--yes)':'var(--no)';
+   s+=`<g class="pp" data-c="${pr[2+j]}" style="cursor:pointer"><rect x="${cx-cw*0.2}" y="0" width="${cw*0.4}" height="${h}" fill="transparent"/>
+   <text x="${cx}" y="${sm?44:56}" text-anchor="middle" font-size="${sm?34:46}" font-weight="800" fill="${col}">${pr[j]}</text>`;
+   s+=`<line x1="${cx-14}" x2="${cx+14}" y1="${base}" y2="${base}" stroke="var(--soft)" stroke-width="3" stroke-linecap="round"/>`;
+   if(j){s+=`<path d="M${cx},${base} Q${cx+4},${top+ph*0.35} ${cx+Math.min(ph*0.55,cw*0.2)},${top+ph*0.12}" fill="none" stroke="var(--line)" stroke-width="${sm?12:16}" stroke-linecap="round"/>
+    <path d="M${cx},${base} Q${cx+4},${top+ph*0.35} ${cx+Math.min(ph*0.55,cw*0.2)},${top+ph*0.12}" fill="none" stroke="var(--paper)" stroke-width="${sm?9:13}" stroke-linecap="round"/>`;
+    for(let a=0;a<3;a++){const yy=top+ph*(0.35+a*0.18);s+=`<path d="M${cx-(sm?36:48)},${yy} ${sm?'q4,-4 8,0 t8,0':'q8,-6 16,0 t16,0'}" fill="none" stroke="${col}" stroke-width="2.5" stroke-linecap="round" opacity="${0.9-a*0.2}"/>`}}
+   else s+=`<line x1="${cx}" x2="${cx}" y1="${base}" y2="${top}" stroke="var(--line)" stroke-width="${sm?12:16}" stroke-linecap="round"/><line x1="${cx}" x2="${cx}" y1="${base}" y2="${top}" stroke="var(--paper)" stroke-width="${sm?9:13}" stroke-linecap="round"/>`;
+   s+=`<text x="${cx}" y="${h-(sm?22:26)}" text-anchor="middle" font-size="${sm?16:20}" class="zh" fill="var(--ink)">${pr[2+j]}</text></g>`});
+  if(k)s+=`<line x1="${x0}" x2="${x0}" y1="20" y2="${h-20}" stroke="var(--line)"/>`});
+ svg.innerHTML=s}
+const ro=new ResizeObserver(draw);ro.observe(svg);
+svg.onclick=e=>{const g=e.target.closest('.pp');if(g)say(g.dataset.c)};
+
+const seg=(a,b,f)=>{a.onclick=()=>{a.classList.add('on');b.classList.remove('on');f()}};
+seg($('slow'),$('norm'),()=>rate=0.6);seg($('norm'),$('slow'),()=>rate=1);
+
+$('go').onclick=()=>{if(!cur){cur=Q[Math.floor(Math.random()*Q.length)];$('res').textContent=''}say(cur.h)};
+document.querySelectorAll('.ans').forEach(b=>b.onclick=()=>{if(!cur){$('res').textContent='Touche d\'abord « Écouter ».';return}
+ n++;const good=+b.dataset.a===cur.a;if(good)ok++;
+ $('res').innerHTML=(good?'✓ Bravo ! ':'✗ Pas tout à fait : ')+`c'était <span class="zh">${cur.h}</span> ${cur.p} « ${cur.f} », ${cur.a?'avec':'sans'} souffle.`;
+ $('res').style.color=good?'var(--oth)':'var(--yes)';$('score').textContent=`Score : ${ok} / ${n}`;cur=null});
+}
+</script>
+</body>
+</html>
