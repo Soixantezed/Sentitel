@@ -1,5 +1,56 @@
 {
  "algorithme": "SM-2",
- "cartes": {},
+ "cartes": {
+  "hsk1-002": {
+   "derniere": null,
+   "echeance": "2026-12-07",
+   "ef": 2.5,
+   "historique": [],
+   "intervalle": 0,
+   "introduite": "2026-12-07",
+   "oublis": 0,
+   "repetitions": 0
+  },
+  "hsk1-036": {
+   "derniere": null,
+   "echeance": "2026-12-07",
+   "ef": 2.5,
+   "historique": [],
+   "intervalle": 0,
+   "introduite": "2026-12-07",
+   "oublis": 0,
+   "repetitions": 0
+  },
+  "hsk1-060": {
+   "derniere": null,
+   "echeance": "2026-12-07",
+   "ef": 2.5,
+   "historique": [],
+   "intervalle": 0,
+   "introduite": "2026-12-07",
+   "oublis": 0,
+   "repetitions": 0
+  },
+  "hsk1-073": {
+   "derniere": null,
+   "echeance": "2026-12-07",
+   "ef": 2.5,
+   "historique": [],
+   "intervalle": 0,
+   "introduite": "2026-12-07",
+   "oublis": 0,
+   "repetitions": 0
+  },
+  "hsk1-126": {
+   "derniere": null,
+   "echeance": "2026-12-07",
+   "ef": 2.5,
+   "historique": [],
+   "intervalle": 0,
+   "introduite": "2026-12-07",
+   "oublis": 0,
+   "repetitions": 0
+  }
+ },
  "version": 1
 }

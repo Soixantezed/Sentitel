@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L01 · Les 4 tons</title>
+<meta name="claude:search" content="Page audio de la leçon 1 de mandarin : les quatre tons et le ton neutre sur la syllabe ma. On touche une carte pour entendre le mot lu par la voix chinoise de l'appareil ou la mélodie du ton, puis on s'entraîne à reconnaître les tons à l'oreille. Fiche de prononciation colorée avec courbes de hauteur, comme un tableau de tons de manuel de chinois.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Noto+Sans+SC:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: patient, clair, un prof qui montre au tableau
+   IDEA: la fiche des tons d'un manuel, où chaque ton a sa couleur et sa courbe
+   PICTURE: l'échelle de hauteur 1-5 avec les 4 courbes, qu'on touche pour entendre
+   COLOUR and TYPE: blanc, encre profonde, une couleur par ton (rouge, orange, vert, bleu) ; Figtree + Noto Sans SC
+   LAYOUT: titre, grand graphique des tons, cartes ma, mots de la leçon, test d'oreille */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#141a22,#eef1f5);--soft:light-dark(#5b6470,#a7b0bb);--line:light-dark(#e4e7ec,#2a313a);--card:light-dark(#f5f6f8,#182029);
+--t1:#e0302a;--t2:#ef8a12;--t3:#1f9d55;--t4:#2f62d6;--t0:light-dark(#7a828c,#9aa3ad)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:auto}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0 0 8px;text-wrap:balance;font-weight:800}
+h2{font-size:24px;margin:0 0 6px}
+p{max-width:68ch;margin:0 0 12px}.soft{color:var(--soft)}
+.zh{font-family:"Noto Sans SC",sans-serif}
+.fig{position:relative;height:clamp(240px,42vw,380px);background:var(--card);border-radius:18px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0}
+button{font:inherit;font-weight:600;min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:focus-visible{outline:3px solid var(--t4);outline-offset:2px}
+button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.c{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:14px 16px;border-radius:16px;border:0;border-top:6px solid var(--k);background:var(--card)}
+.c .h{font-size:40px;line-height:1.1;font-family:"Noto Sans SC",sans-serif;font-weight:700}
+.c .p{font-size:20px;font-weight:800;color:var(--k)}
+.c .f{font-weight:400;color:var(--soft);font-size:15px}
+.c.play{box-shadow:0 0 0 3px var(--k)}
+.warn{display:none;background:light-dark(#fff3e0,#2b2112);border-radius:12px;padding:12px 16px;margin-top:12px}
+.quiz{background:var(--card);border-radius:18px;padding:20px}
+#res{min-height:28px;font-weight:600;font-size:18px}
+#score{color:var(--soft)}
+@media(prefers-reduced-motion:reduce){.c.play{box-shadow:none}}
+</style>
+</head>
+<body>
+<header class="band">
+<h1>Leçon 1 · Les 4 tons</h1>
+<p class="soft">Une syllabe = initiale + finale + ton. Même son « ma », 4 sens différents. Touche une courbe ou une carte pour l'écouter.</p>
+<div class="bar" role="group" aria-label="Réglages">
+<span>Vitesse :</span>
+<button id="slow" class="on" type="button">Lente</button>
+<button id="norm" type="button">Normale</button>
+<span class="soft" style="margin-left:8px">Son :</span>
+<button id="mVoice" class="on" type="button">Voix</button>
+<button id="mTone" type="button">Mélodie du ton</button>
+</div>
+<div class="warn" id="warn">Pas de voix chinoise trouvée sur cet appareil. Le mode « Mélodie du ton » marche quand même.
+Pour ajouter une voix : <b>iPhone</b> Réglages → Accessibilité → Contenu énoncé → Voix → Chinois (Mandarin) ; <b>Android</b> Paramètres → Synthèse vocale → Langue → Chinois.</div>
+<div class="fig" id="fig"><svg id="svg" role="img" aria-label="Courbes de hauteur des quatre tons sur une échelle de 1 à 5"></svg></div>
+</header>
+
+<section class="band">
+<h2>La syllabe <span class="zh">ma</span> sur les 5 tons</h2>
+<p class="soft">Le chiffre entre parenthèses est la hauteur de la voix, de 1 (grave) à 5 (aigu).</p>
+<div class="grid" id="ma"></div>
+</section>
+
+<section class="band">
+<h2>À dire à voix haute</h2>
+<p class="soft">Écoute, puis répète 3 fois. 你好 s'écrit nǐ hǎo mais se dit <b>ní</b> hǎo (deux 3<sup>e</sup> tons de suite : le premier devient un 2<sup>e</sup>).</p>
+<div class="grid" id="words"></div>
+</section>
+
+<section class="band">
+<div class="quiz">
+<h2>Test d'oreille : quel ton ?</h2>
+<p class="soft">Touche « Écouter », puis choisis le ton entendu. Tu peux réécouter autant que tu veux.</p>
+<div class="bar"><button id="go" type="button">▶ Écouter</button>
+<button class="ans" data-t="1" type="button">mā · 1er</button><button class="ans" data-t="2" type="button">má · 2e</button>
+<button class="ans" data-t="3" type="button">mǎ · 3e</button><button class="ans" data-t="4" type="button">mà · 4e</button></div>
+<div id="res" aria-live="polite"></div><div id="score"></div>
+</div>
+</section>
+
+<script>
+{
+const T={1:[5,5],2:[3,5],3:[2,1,4],4:[5,1],0:[3,3]};
+const MA=[
+ {t:1,h:'妈',p:'mā',f:'maman',d:'haut et plat (55)'},
+ {t:2,h:'麻',p:'má',f:'chanvre',d:'monte, comme « Hein ? » (35)'},
+ {t:3,h:'马',p:'mǎ',f:'cheval',d:'descend puis remonte (214)'},
+ {t:4,h:'骂',p:'mà',f:'gronder',d:'tombe, comme « Non ! » (51)'},
+ {t:0,h:'吗',p:'ma',f:'est-ce que… ?',d:'ton neutre : court, léger'}];
+const W=[
+ {t:1,h:'八',p:'bā',f:'huit'},{t:4,h:'大',p:'dà',f:'grand'},{t:3,h:'好',p:'hǎo',f:'bien, bon'},
+ {t:3,h:'你好',p:'nǐ hǎo',f:'bonjour'},{t:1,h:'妈妈',p:'māma',f:'maman'},{t:4,h:'爸爸',p:'bàba',f:'papa'},
+ {t:4,h:'谢谢',p:'xièxie',f:'merci'},{t:4,h:'不是',p:'bú shì',f:'ce n\'est pas'}];
+const col=t=>`var(--t${t})`;
+let rate=0.6,mode='voice',voice=null,ac=null,cur=null,ok=0,n=0;
+const $=id=>document.getElementById(id);
+
+function pickVoice(){const v=speechSynthesis.getVoices();voice=v.find(x=>/zh[-_]CN/i.test(x.lang))||v.find(x=>/^zh/i.test(x.lang))||null;
+ $('warn').style.display=(v.length&&!voice)?'block':'none'}
+if('speechSynthesis'in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}else $('warn').style.display='block';
+
+function hum(t){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();
+ const pts=T[t],dur=(t===0?0.28:0.75)/(rate<1?0.8:1),o=ac.createOscillator(),g=ac.createGain(),now=ac.currentTime,f=l=>140*Math.pow(2,(l-1)/4*0.9);
+ o.type='triangle';o.frequency.setValueAtTime(f(pts[0]),now);
+ pts.forEach((l,i)=>{if(i)o.frequency.linearRampToValueAtTime(f(l),now+dur*i/(pts.length-1))});
+ g.gain.setValueAtTime(0,now);g.gain.linearRampToValueAtTime(0.35,now+0.03);g.gain.setValueAtTime(0.35,now+dur-0.06);g.gain.linearRampToValueAtTime(0,now+dur);
+ o.connect(g).connect(ac.destination);o.start(now);o.stop(now+dur+0.02)}catch(e){}}
+
+function say(txt,t){if(mode==='tone'||!voice){hum(t);return}
+ try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang=voice.lang;u.voice=voice;u.rate=rate;speechSynthesis.speak(u)}catch(e){hum(t)}}
+
+function flash(el){el.classList.add('play');setTimeout(()=>el.classList.remove('play'),700)}
+function cards(box,list,desc){box.innerHTML=list.map((w,i)=>`<button type="button" class="c" style="--k:${col(w.t)}" data-i="${i}">
+ <span class="h">${w.h}</span><span class="p">${w.p}</span><span class="f">« ${w.f} »</span>${desc?`<span class="f">${w.d}</span>`:''}</button>`).join('');
+ box.onclick=e=>{const b=e.target.closest('.c');if(!b)return;const w=list[b.dataset.i];flash(b);say(w.h,w.t)}}
+cards($('ma'),MA,true);cards($('words'),W,false);
+
+const svg=$('svg');
+function draw(){const w=svg.clientWidth,h=svg.clientHeight,small=w<520,L=small?34:52,R=16,top=20,bot=small?44:52;
+ const x=(i,n,k)=>L+(w-L-R)*(k+0.12+0.76*i/(n-1))/5,y=l=>top+(h-top-bot)*(5-l)/4;
+ let s='';for(let l=1;l<=5;l++)s+=`<line x1="${L}" x2="${w-R}" y1="${y(l)}" y2="${y(l)}" stroke="var(--line)"/><text x="${L-10}" y="${y(l)+5}" text-anchor="end" fill="var(--soft)" font-size="13">${l}</text>`;
+ MA.forEach((m,k)=>{const p=T[m.t],d=p.map((l,i)=>`${i?'L':'M'}${x(i,p.length,k)},${y(l)}`).join('');
+  s+=`<g class="tc" data-k="${k}" style="cursor:pointer"><rect x="${L+(w-L-R)*k/5}" y="0" width="${(w-L-R)/5}" height="${h}" fill="transparent"/>
+  <path d="${d}" fill="none" stroke="${col(m.t)}" stroke-width="${small?7:10}" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="${L+(w-L-R)*(k+0.5)/5}" y="${h-16}" text-anchor="middle" font-size="${small?17:22}" font-weight="800" fill="${col(m.t)}">${m.p}</text></g>`});
+ svg.innerHTML=s}
+const ro=new ResizeObserver(draw);ro.observe(svg);
+svg.onclick=e=>{const g=e.target.closest('.tc');if(!g)return;const m=MA[g.dataset.k];say(m.h,m.t)};
+
+const seg=(a,b,f)=>{a.onclick=()=>{a.classList.add('on');b.classList.remove('on');f()}};
+seg($('slow'),$('norm'),()=>rate=0.6);seg($('norm'),$('slow'),()=>rate=1);
+seg($('mVoice'),$('mTone'),()=>mode='voice');seg($('mTone'),$('mVoice'),()=>mode='tone');
+
+$('go').onclick=()=>{if(!cur){cur=MA[Math.floor(Math.random()*4)];$('res').textContent=''}say(cur.h,cur.t)};
+document.querySelectorAll('.ans').forEach(b=>b.onclick=()=>{if(!cur){$('res').textContent='Touche d\'abord « Écouter ».';return}
+ n++;const good=+b.dataset.t===cur.t;if(good)ok++;
+ $('res').innerHTML=(good?'✓ Bravo ! ':'✗ Pas tout à fait : ')+`c'était <span class="zh">${cur.h}</span> ${cur.p} « ${cur.f} », ${cur.d}.`;
+ $('res').style.color=good?'var(--t3)':'var(--t1)';$('score').textContent=`Score : ${ok} / ${n}`;cur=null});
+}
+</script>
+</body>
+</html>
