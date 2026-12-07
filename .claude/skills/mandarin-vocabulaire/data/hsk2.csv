@@ -1,0 +1,148 @@
+id,hsk,hanzi,pinyin,tons,francais,exemple,exemple_pinyin,exemple_fr
+hsk2-001,2,吧,ba,5,"particule (suggestion, supposition)",我们走吧！,Wǒmen zǒu ba!,Allons-y !
+hsk2-002,2,白,bái,2,blanc,他的衣服是白的。,Tā de yīfu shì bái de.,Ses vêtements sont blancs.
+hsk2-003,2,百,bǎi,3,cent,这件衣服三百块。,Zhè jiàn yīfu sānbǎi kuài.,Ce vêtement coûte trois cents yuans.
+hsk2-004,2,帮助,bāngzhù,1-4,aider ; aide,谢谢你的帮助！,Xièxie nǐ de bāngzhù!,Merci pour ton aide !
+hsk2-005,2,报纸,bàozhǐ,4-3,journal (papier),爸爸每天看报纸。,Bàba měi tiān kàn bàozhǐ.,Papa lit le journal tous les jours.
+hsk2-006,2,比,bǐ,3,que (comparaison) ; comparer,我比他高。,Wǒ bǐ tā gāo.,Je suis plus grand(e) que lui.
+hsk2-007,2,便宜,piányi,2-5,"bon marché, pas cher",这个很便宜。,Zhège hěn piányi.,C'est très bon marché.
+hsk2-008,2,别,bié,2,ne… pas (impératif) ; autre,别说话！,Bié shuōhuà!,Ne parle pas !
+hsk2-009,2,唱歌,chàng gē,4-1,chanter,她喜欢唱歌。,Tā xǐhuan chàng gē.,Elle aime chanter.
+hsk2-010,2,出,chū,1,sortir,他出去了。,Tā chūqu le.,Il est sorti.
+hsk2-011,2,穿,chuān,1,"porter, mettre (vêtements)",今天很冷，多穿衣服。,"Jīntiān hěn lěng, duō chuān yīfu.","Il fait froid aujourd'hui, couvre-toi bien."
+hsk2-012,2,船,chuán,2,bateau,我们坐船去。,Wǒmen zuò chuán qù.,Nous y allons en bateau.
+hsk2-013,2,次,cì,4,fois (classificateur),我去过两次北京。,Wǒ qùguo liǎng cì Běijīng.,Je suis allé(e) deux fois à Pékin.
+hsk2-014,2,从,cóng,2,"depuis, de (origine)",你从哪儿来？,Nǐ cóng nǎr lái?,D'où viens-tu ?
+hsk2-015,2,错,cuò,4,"faux, erroné ; erreur",对不起，我错了。,"Duìbuqǐ, wǒ cuò le.","Pardon, je me suis trompé(e)."
+hsk2-016,2,打篮球,dǎ lánqiú,3-2-2,jouer au basket,我们下午去打篮球。,Wǒmen xiàwǔ qù dǎ lánqiú.,"Cet après-midi, on va jouer au basket."
+hsk2-017,2,大家,dàjiā,4-1,tout le monde,大家好！,Dàjiā hǎo!,Bonjour à tous !
+hsk2-018,2,但是,dànshì,4-4,mais,我很累，但是很高兴。,"Wǒ hěn lèi, dànshì hěn gāoxìng.","Je suis fatigué(e), mais content(e)."
+hsk2-019,2,到,dào,4,arriver ; jusqu'à,我到家了。,Wǒ dào jiā le.,Je suis arrivé(e) à la maison.
+hsk2-020,2,得,de,5,particule de degré / de manière (说得很好),你说得很好！,Nǐ shuō de hěn hǎo!,Tu parles très bien !
+hsk2-021,2,弟弟,dìdi,4-5,petit frère,我弟弟十岁。,Wǒ dìdi shí suì.,Mon petit frère a dix ans.
+hsk2-022,2,第一,dì-yī,4-1,premier,这是我第一次来中国。,Zhè shì wǒ dì-yī cì lái Zhōngguó.,C'est la première fois que je viens en Chine.
+hsk2-023,2,懂,dǒng,3,comprendre,你懂了吗？,Nǐ dǒng le ma?,Tu as compris ?
+hsk2-024,2,房间,fángjiān,2-1,"chambre, pièce",我的房间很小。,Wǒ de fángjiān hěn xiǎo.,Ma chambre est petite.
+hsk2-025,2,非常,fēicháng,1-2,"extrêmement, très",今天非常冷。,Jīntiān fēicháng lěng.,Il fait extrêmement froid aujourd'hui.
+hsk2-026,2,服务员,fúwùyuán,2-4-2,"serveur, serveuse",服务员，请给我一杯茶。,"Fúwùyuán, qǐng gěi wǒ yì bēi chá.","Serveur, un thé s'il vous plaît."
+hsk2-027,2,高,gāo,1,"haut, grand (de taille)",他很高。,Tā hěn gāo.,Il est très grand.
+hsk2-028,2,告诉,gàosu,4-5,"dire (à qqn), informer",请告诉我你的名字。,Qǐng gàosu wǒ nǐ de míngzi.,"Dis-moi ton nom, s'il te plaît."
+hsk2-029,2,哥哥,gēge,1-5,grand frère,我哥哥在北京工作。,Wǒ gēge zài Běijīng gōngzuò.,Mon grand frère travaille à Pékin.
+hsk2-030,2,给,gěi,3,"donner ; à, pour",我给你一本书。,Wǒ gěi nǐ yì běn shū.,Je te donne un livre.
+hsk2-031,2,公共汽车,gōnggòng qìchē,1-4-4-1,bus,我坐公共汽车去上班。,Wǒ zuò gōnggòng qìchē qù shàngbān.,Je vais au travail en bus.
+hsk2-032,2,公斤,gōngjīn,1-1,kilogramme,我买了两公斤苹果。,Wǒ mǎile liǎng gōngjīn píngguǒ.,J'ai acheté deux kilos de pommes.
+hsk2-033,2,公司,gōngsī,1-1,"entreprise, société",她在一家公司工作。,Tā zài yì jiā gōngsī gōngzuò.,Elle travaille dans une entreprise.
+hsk2-034,2,贵,guì,4,cher,这个太贵了！,Zhège tài guì le!,C'est trop cher !
+hsk2-035,2,还,hái,2,encore ; aussi,我还没吃饭。,Wǒ hái méi chī fàn.,Je n'ai pas encore mangé.
+hsk2-036,2,孩子,háizi,2-5,enfant,你有几个孩子？,Nǐ yǒu jǐ ge háizi?,Combien d'enfants as-tu ?
+hsk2-037,2,好吃,hǎochī,3-1,"bon (à manger), délicieux",这个菜很好吃。,Zhège cài hěn hǎochī.,Ce plat est délicieux.
+hsk2-038,2,号,hào,4,numéro ; jour du mois,今天几号？,Jīntiān jǐ hào?,On est le combien aujourd'hui ?
+hsk2-039,2,黑,hēi,1,noir,我的猫是黑的。,Wǒ de māo shì hēi de.,Mon chat est noir.
+hsk2-040,2,红,hóng,2,rouge,这个苹果很红。,Zhège píngguǒ hěn hóng.,Cette pomme est bien rouge.
+hsk2-041,2,欢迎,huānyíng,1-2,bienvenue ; accueillir,欢迎你来我家！,Huānyíng nǐ lái wǒ jiā!,Bienvenue chez moi !
+hsk2-042,2,回答,huídá,2-2,répondre ; réponse,请回答我的问题。,Qǐng huídá wǒ de wèntí.,"Réponds à ma question, s'il te plaît."
+hsk2-043,2,机场,jīchǎng,1-3,aéroport,我们几点去机场？,Wǒmen jǐ diǎn qù jīchǎng?,À quelle heure allons-nous à l'aéroport ?
+hsk2-044,2,鸡蛋,jīdàn,1-4,œuf (de poule),我早上吃了两个鸡蛋。,Wǒ zǎoshang chīle liǎng ge jīdàn.,"Ce matin, j'ai mangé deux œufs."
+hsk2-045,2,件,jiàn,4,"classificateur (vêtements, affaires)",我买了一件衣服。,Wǒ mǎile yí jiàn yīfu.,J'ai acheté un vêtement.
+hsk2-046,2,教室,jiàoshì,4-4,salle de classe,老师在教室里。,Lǎoshī zài jiàoshì li.,Le professeur est dans la salle de classe.
+hsk2-047,2,介绍,jièshào,4-4,présenter,我来介绍一下。,Wǒ lái jièshào yíxià.,Je vais faire les présentations.
+hsk2-048,2,姐姐,jiějie,3-5,grande sœur,我姐姐是医生。,Wǒ jiějie shì yīshēng.,Ma grande sœur est médecin.
+hsk2-049,2,近,jìn,4,"proche, près",我家离学校很近。,Wǒ jiā lí xuéxiào hěn jìn.,J'habite près de l'école.
+hsk2-050,2,进,jìn,4,entrer,请进！,Qǐng jìn!,Entrez !
+hsk2-051,2,就,jiù,4,justement ; tout de suite,我就是王老师。,Wǒ jiù shì Wáng lǎoshī.,"C'est moi, le professeur Wang."
+hsk2-052,2,觉得,juéde,2-5,"trouver, penser (que)",我觉得汉语很有意思。,Wǒ juéde Hànyǔ hěn yǒu yìsi.,Je trouve le chinois très intéressant.
+hsk2-053,2,咖啡,kāfēi,1-1,café,你喝咖啡吗？,Nǐ hē kāfēi ma?,Tu bois du café ?
+hsk2-054,2,开始,kāishǐ,1-3,commencer,我们开始上课吧。,Wǒmen kāishǐ shàngkè ba.,Commençons le cours.
+hsk2-055,2,考试,kǎoshì,3-4,examen ; passer un examen,明天有考试。,Míngtiān yǒu kǎoshì.,Il y a un examen demain.
+hsk2-056,2,可能,kěnéng,3-2,peut-être ; possible,明天可能下雨。,Míngtiān kěnéng xià yǔ.,Il va peut-être pleuvoir demain.
+hsk2-057,2,可以,kěyǐ,3-3,pouvoir (permission),我可以坐这儿吗？,Wǒ kěyǐ zuò zhèr ma?,Je peux m'asseoir ici ?
+hsk2-058,2,课,kè,4,"cours, leçon",我们下午有汉语课。,Wǒmen xiàwǔ yǒu Hànyǔ kè.,Nous avons cours de chinois cet après-midi.
+hsk2-059,2,快,kuài,4,rapide ; vite,他跑得很快。,Tā pǎo de hěn kuài.,Il court très vite.
+hsk2-060,2,快乐,kuàilè,4-4,"joyeux, heureux",生日快乐！,Shēngrì kuàilè!,Joyeux anniversaire !
+hsk2-061,2,累,lèi,4,fatigué,我今天很累。,Wǒ jīntiān hěn lèi.,Je suis très fatigué(e) aujourd'hui.
+hsk2-062,2,离,lí,2,à (telle distance) de,火车站离这儿远吗？,Huǒchēzhàn lí zhèr yuǎn ma?,La gare est loin d'ici ?
+hsk2-063,2,两,liǎng,3,deux (devant un classificateur),我有两个姐姐。,Wǒ yǒu liǎng ge jiějie.,J'ai deux grandes sœurs.
+hsk2-064,2,路,lù,4,"route, chemin ; ligne (de bus)",你知道路吗？,Nǐ zhīdào lù ma?,Tu connais le chemin ?
+hsk2-065,2,旅游,lǚyóu,3-2,voyager (tourisme),我想去中国旅游。,Wǒ xiǎng qù Zhōngguó lǚyóu.,Je veux faire un voyage en Chine.
+hsk2-066,2,卖,mài,4,vendre,这个商店卖水果。,Zhège shāngdiàn mài shuǐguǒ.,Ce magasin vend des fruits.
+hsk2-067,2,慢,màn,4,lent ; lentement,请说慢一点儿。,Qǐng shuō màn yìdiǎnr.,"Parlez plus lentement, s'il vous plaît."
+hsk2-068,2,忙,máng,2,occupé,你今天忙吗？,Nǐ jīntiān máng ma?,Tu es occupé(e) aujourd'hui ?
+hsk2-069,2,每,měi,3,chaque,我每天学习汉语。,Wǒ měi tiān xuéxí Hànyǔ.,J'étudie le chinois chaque jour.
+hsk2-070,2,妹妹,mèimei,4-5,petite sœur,我妹妹很漂亮。,Wǒ mèimei hěn piàoliang.,Ma petite sœur est très jolie.
+hsk2-071,2,门,mén,2,porte,请开门。,Qǐng kāi mén.,"Ouvre la porte, s'il te plaît."
+hsk2-072,2,男人,nánrén,2-2,homme,那个男人是谁？,Nàge nánrén shì shéi?,Qui est cet homme ?
+hsk2-073,2,您,nín,2,vous (politesse),您好！,Nín hǎo!,Bonjour ! (poli)
+hsk2-074,2,牛奶,niúnǎi,2-3,lait,我每天早上喝牛奶。,Wǒ měi tiān zǎoshang hē niúnǎi.,Je bois du lait tous les matins.
+hsk2-075,2,女人,nǚrén,3-2,femme,那个女人是我的老师。,Nàge nǚrén shì wǒ de lǎoshī.,Cette femme est ma professeure.
+hsk2-076,2,旁边,pángbiān,2-1,à côté,医院在学校旁边。,Yīyuàn zài xuéxiào pángbiān.,L'hôpital est à côté de l'école.
+hsk2-077,2,跑步,pǎobù,3-4,"courir, faire du jogging",我每天早上跑步。,Wǒ měi tiān zǎoshang pǎobù.,Je cours tous les matins.
+hsk2-078,2,票,piào,4,"billet, ticket",我买了两张票。,Wǒ mǎile liǎng zhāng piào.,J'ai acheté deux billets.
+hsk2-079,2,妻子,qīzi,1-5,épouse,他的妻子是中国人。,Tā de qīzi shì Zhōngguó rén.,Sa femme est chinoise.
+hsk2-080,2,起床,qǐchuáng,3-2,se lever (du lit),你几点起床？,Nǐ jǐ diǎn qǐchuáng?,À quelle heure te lèves-tu ?
+hsk2-081,2,千,qiān,1,mille,这个电脑五千块。,Zhège diànnǎo wǔqiān kuài.,Cet ordinateur coûte cinq mille yuans.
+hsk2-082,2,晴,qíng,2,"ensoleillé, dégagé",今天是晴天。,Jīntiān shì qíngtiān.,"Aujourd'hui, il fait beau."
+hsk2-083,2,去年,qùnián,4-2,l'année dernière,我去年去了北京。,Wǒ qùnián qùle Běijīng.,"L'an dernier, je suis allé(e) à Pékin."
+hsk2-084,2,让,ràng,4,laisser ; faire faire,妈妈让我去买牛奶。,Māma ràng wǒ qù mǎi niúnǎi.,Maman m'envoie acheter du lait.
+hsk2-085,2,上班,shàngbān,4-1,"aller au travail, travailler",你几点上班？,Nǐ jǐ diǎn shàngbān?,À quelle heure commences-tu le travail ?
+hsk2-086,2,身体,shēntǐ,1-3,corps ; santé,你身体好吗？,Nǐ shēntǐ hǎo ma?,Tu es en bonne santé ?
+hsk2-087,2,生病,shēngbìng,1-4,tomber malade,他生病了。,Tā shēngbìng le.,Il est malade.
+hsk2-088,2,生日,shēngrì,1-4,anniversaire,你的生日是几月几号？,Nǐ de shēngrì shì jǐ yuè jǐ hào?,"C'est quand, ton anniversaire ?"
+hsk2-089,2,时间,shíjiān,2-1,"temps (durée), moment",你明天有时间吗？,Nǐ míngtiān yǒu shíjiān ma?,Tu as du temps demain ?
+hsk2-090,2,事情,shìqing,4-5,"affaire, chose (à faire)",我今天有很多事情。,Wǒ jīntiān yǒu hěn duō shìqing.,J'ai beaucoup de choses à faire aujourd'hui.
+hsk2-091,2,手表,shǒubiǎo,3-3,montre,这块手表很贵。,Zhè kuài shǒubiǎo hěn guì.,Cette montre est très chère.
+hsk2-092,2,手机,shǒujī,3-1,téléphone portable,我的手机在哪儿？,Wǒ de shǒujī zài nǎr?,Où est mon portable ?
+hsk2-093,2,送,sòng,4,offrir ; raccompagner,我送你一本书。,Wǒ sòng nǐ yì běn shū.,Je t'offre un livre.
+hsk2-094,2,所以,suǒyǐ,3-3,"donc, c'est pourquoi",我生病了，所以没去上班。,"Wǒ shēngbìng le, suǒyǐ méi qù shàngbān.","J'étais malade, donc je ne suis pas allé(e) au travail."
+hsk2-095,2,它,tā,1,"il, elle (objet, animal)",我有一只猫，它很小。,"Wǒ yǒu yì zhī māo, tā hěn xiǎo.","J'ai un chat, il est tout petit."
+hsk2-096,2,踢,tī,1,donner un coup de pied ; jouer (au foot),他们在踢足球。,Tāmen zài tī zúqiú.,Ils jouent au football.
+hsk2-097,2,题,tí,2,"question (d'exercice), problème",这个题我不会。,Zhège tí wǒ bú huì.,Je ne sais pas faire cet exercice.
+hsk2-098,2,跳舞,tiàowǔ,4-3,danser,你喜欢跳舞吗？,Nǐ xǐhuan tiàowǔ ma?,Tu aimes danser ?
+hsk2-099,2,外,wài,4,"dehors, extérieur",外面下雨了。,Wàimian xià yǔ le.,Il pleut dehors.
+hsk2-100,2,完,wán,2,"finir, terminer",我吃完了。,Wǒ chīwán le.,J'ai fini de manger.
+hsk2-101,2,玩,wán,2,"jouer, s'amuser",孩子们在外面玩。,Háizimen zài wàimian wán.,Les enfants jouent dehors.
+hsk2-102,2,晚上,wǎnshang,3-5,soir,晚上好！,Wǎnshang hǎo!,Bonsoir !
+hsk2-103,2,为,wèi,4,pour (为什么 : pourquoi),你为什么学习汉语？,Nǐ wèi shénme xuéxí Hànyǔ?,Pourquoi apprends-tu le chinois ?
+hsk2-104,2,问,wèn,4,demander (poser une question),我可以问你一个问题吗？,Wǒ kěyǐ wèn nǐ yí ge wèntí ma?,Je peux te poser une question ?
+hsk2-105,2,问题,wèntí,4-2,question ; problème,没问题！,Méi wèntí!,Pas de problème !
+hsk2-106,2,希望,xīwàng,1-4,espérer ; espoir,我希望明天是晴天。,Wǒ xīwàng míngtiān shì qíngtiān.,J'espère qu'il fera beau demain.
+hsk2-107,2,洗,xǐ,3,laver,我在洗衣服。,Wǒ zài xǐ yīfu.,Je fais la lessive.
+hsk2-108,2,西瓜,xīguā,1-1,pastèque,西瓜很好吃。,Xīguā hěn hǎochī.,"La pastèque, c'est délicieux."
+hsk2-109,2,向,xiàng,4,"vers, en direction de",向右边走。,Xiàng yòubian zǒu.,Allez vers la droite.
+hsk2-110,2,小时,xiǎoshí,3-2,heure (durée),我每天工作八个小时。,Wǒ měi tiān gōngzuò bā ge xiǎoshí.,Je travaille huit heures par jour.
+hsk2-111,2,笑,xiào,4,"rire, sourire",她笑了。,Tā xiào le.,Elle a souri.
+hsk2-112,2,新,xīn,1,"nouveau, neuf",这是我的新手机。,Zhè shì wǒ de xīn shǒujī.,C'est mon nouveau portable.
+hsk2-113,2,姓,xìng,4,avoir pour nom de famille ; nom de famille,您贵姓？——我姓王。,Nín guì xìng? — Wǒ xìng Wáng.,Quel est votre nom ? — Je m'appelle Wang.
+hsk2-114,2,休息,xiūxi,1-5,se reposer,你累了，休息一下吧。,"Nǐ lèi le, xiūxi yíxià ba.","Tu es fatigué(e), repose-toi un peu."
+hsk2-115,2,雪,xuě,3,neige,下雪了！,Xià xuě le!,Il neige !
+hsk2-116,2,颜色,yánsè,2-4,couleur,你喜欢什么颜色？,Nǐ xǐhuan shénme yánsè?,Quelle couleur aimes-tu ?
+hsk2-117,2,眼睛,yǎnjing,3-5,"œil, yeux",她的眼睛很漂亮。,Tā de yǎnjing hěn piàoliang.,Elle a de très beaux yeux.
+hsk2-118,2,羊肉,yángròu,2-4,viande de mouton,你吃羊肉吗？,Nǐ chī yángròu ma?,Tu manges du mouton ?
+hsk2-119,2,药,yào,4,médicament,你吃药了吗？,Nǐ chī yào le ma?,Tu as pris ton médicament ?
+hsk2-120,2,要,yào,4,vouloir ; devoir ; aller (futur proche),我要一杯咖啡。,Wǒ yào yì bēi kāfēi.,Je voudrais un café.
+hsk2-121,2,也,yě,3,aussi,我也是学生。,Wǒ yě shì xuésheng.,"Moi aussi, je suis étudiant(e)."
+hsk2-122,2,一起,yìqǐ,4-3,ensemble,我们一起去吧！,Wǒmen yìqǐ qù ba!,Allons-y ensemble !
+hsk2-123,2,已经,yǐjīng,3-1,déjà,我已经吃饭了。,Wǒ yǐjīng chī fàn le.,J'ai déjà mangé.
+hsk2-124,2,意思,yìsi,4-5,"sens, signification",这个字是什么意思？,Zhège zì shì shénme yìsi?,Que veut dire ce caractère ?
+hsk2-125,2,因为,yīnwèi,1-4,parce que,因为下雨，所以我没去。,"Yīnwèi xià yǔ, suǒyǐ wǒ méi qù.","Comme il pleuvait, je n'y suis pas allé(e)."
+hsk2-126,2,阴,yīn,1,"nuageux, couvert",今天是阴天。,Jīntiān shì yīntiān.,"Aujourd'hui, le ciel est couvert."
+hsk2-127,2,游泳,yóuyǒng,2-3,nager,你会游泳吗？,Nǐ huì yóuyǒng ma?,Sais-tu nager ?
+hsk2-128,2,右边,yòubian,4-5,"à droite, côté droit",商店在右边。,Shāngdiàn zài yòubian.,Le magasin est à droite.
+hsk2-129,2,鱼,yú,2,poisson,我喜欢吃鱼。,Wǒ xǐhuan chī yú.,J'aime manger du poisson.
+hsk2-130,2,元,yuán,2,yuan (à l'écrit),这本书二十元。,Zhè běn shū èrshí yuán.,Ce livre coûte vingt yuans.
+hsk2-131,2,远,yuǎn,3,loin,你家远吗？,Nǐ jiā yuǎn ma?,Tu habites loin ?
+hsk2-132,2,运动,yùndòng,4-4,sport ; faire du sport,我喜欢运动。,Wǒ xǐhuan yùndòng.,J'aime faire du sport.
+hsk2-133,2,再,zài,4,"de nouveau, encore (à l'avenir)",请再说一次。,Qǐng zài shuō yí cì.,"Répétez, s'il vous plaît."
+hsk2-134,2,早上,zǎoshang,3-5,matin (tôt),早上好！,Zǎoshang hǎo!,Bonjour ! (le matin)
+hsk2-135,2,张,zhāng,1,classificateur (objets plats) ; nom Zhang,请给我一张票。,Qǐng gěi wǒ yì zhāng piào.,"Un billet, s'il vous plaît."
+hsk2-136,2,长,cháng,2,long,这个电影很长。,Zhège diànyǐng hěn cháng.,Ce film est très long.
+hsk2-137,2,丈夫,zhàngfu,4-5,mari,她丈夫是医生。,Tā zhàngfu shì yīshēng.,Son mari est médecin.
+hsk2-138,2,找,zhǎo,3,chercher ; trouver,你在找什么？,Nǐ zài zhǎo shénme?,Qu'est-ce que tu cherches ?
+hsk2-139,2,着,zhe,5,particule (état qui dure),门开着。,Mén kāizhe.,La porte est ouverte.
+hsk2-140,2,真,zhēn,1,vraiment ; vrai,你的汉语真好！,Nǐ de Hànyǔ zhēn hǎo!,Ton chinois est vraiment bon !
+hsk2-141,2,正在,zhèngzài,4-4,être en train de,我正在吃饭。,Wǒ zhèngzài chī fàn.,Je suis en train de manger.
+hsk2-142,2,知道,zhīdào,1-4,savoir,我不知道。,Wǒ bù zhīdào.,Je ne sais pas.
+hsk2-143,2,准备,zhǔnbèi,3-4,préparer ; se préparer à,我在准备考试。,Wǒ zài zhǔnbèi kǎoshì.,Je prépare un examen.
+hsk2-144,2,自行车,zìxíngchē,4-2-1,vélo,我骑自行车上班。,Wǒ qí zìxíngchē shàngbān.,Je vais au travail à vélo.
+hsk2-145,2,走,zǒu,3,marcher ; partir,我走了，再见！,"Wǒ zǒu le, zàijiàn!","J'y vais, au revoir !"
+hsk2-146,2,最,zuì,4,le plus,我最喜欢喝茶。,Wǒ zuì xǐhuan hē chá.,"Ce que je préfère, c'est boire du thé."
+hsk2-147,2,左边,zuǒbian,3-5,"à gauche, côté gauche",学校在左边。,Xuéxiào zài zuǒbian.,L'école est à gauche.

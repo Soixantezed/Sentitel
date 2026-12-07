@@ -1,0 +1,151 @@
+id,hsk,hanzi,pinyin,tons,francais,exemple,exemple_pinyin,exemple_fr
+hsk1-001,1,爱,ài,4,aimer,我爱我的妈妈。,Wǒ ài wǒ de māma.,J'aime ma maman.
+hsk1-002,1,八,bā,1,huit,我有八本书。,Wǒ yǒu bā běn shū.,J'ai huit livres.
+hsk1-003,1,爸爸,bàba,4-5,"papa, père",我爸爸是老师。,Wǒ bàba shì lǎoshī.,Mon père est professeur.
+hsk1-004,1,杯子,bēizi,1-5,"verre, tasse",这是我的杯子。,Zhè shì wǒ de bēizi.,C'est ma tasse.
+hsk1-005,1,北京,Běijīng,3-1,Pékin,我想去北京。,Wǒ xiǎng qù Běijīng.,Je veux aller à Pékin.
+hsk1-006,1,本,běn,3,"classificateur des livres, cahiers",我买了三本书。,Wǒ mǎile sān běn shū.,J'ai acheté trois livres.
+hsk1-007,1,不,bù,4,"ne… pas, non",我不喝茶。,Wǒ bù hē chá.,Je ne bois pas de thé.
+hsk1-008,1,不客气,bù kèqi,4-4-5,"de rien, je vous en prie",——谢谢！——不客气。,— Xièxie! — Bú kèqi.,— Merci ! — De rien.
+hsk1-009,1,菜,cài,4,"plat, légume",我想吃中国菜。,Wǒ xiǎng chī Zhōngguó cài.,J'ai envie de manger chinois.
+hsk1-010,1,茶,chá,2,thé,你喝茶吗？,Nǐ hē chá ma?,Tu bois du thé ?
+hsk1-011,1,吃,chī,1,manger,我们去吃米饭。,Wǒmen qù chī mǐfàn.,Allons manger du riz.
+hsk1-012,1,出租车,chūzūchē,1-1-1,taxi,我们坐出租车去。,Wǒmen zuò chūzūchē qù.,On y va en taxi.
+hsk1-013,1,打电话,dǎ diànhuà,3-4-4,téléphoner,我在打电话。,Wǒ zài dǎ diànhuà.,Je suis au téléphone.
+hsk1-014,1,大,dà,4,grand,这个商店很大。,Zhège shāngdiàn hěn dà.,Ce magasin est très grand.
+hsk1-015,1,的,de,5,particule de possession / de détermination,这是我的书。,Zhè shì wǒ de shū.,C'est mon livre.
+hsk1-016,1,点,diǎn,3,heure (à l'horloge) ; un peu,现在三点。,Xiànzài sān diǎn.,Il est trois heures.
+hsk1-017,1,电脑,diànnǎo,4-3,ordinateur,我的电脑很小。,Wǒ de diànnǎo hěn xiǎo.,Mon ordinateur est petit.
+hsk1-018,1,电视,diànshì,4-4,télévision,爸爸在看电视。,Bàba zài kàn diànshì.,Papa regarde la télé.
+hsk1-019,1,电影,diànyǐng,4-3,film,我喜欢看电影。,Wǒ xǐhuan kàn diànyǐng.,J'aime regarder des films.
+hsk1-020,1,东西,dōngxi,1-5,"chose, truc",你想买什么东西？,Nǐ xiǎng mǎi shénme dōngxi?,Qu'est-ce que tu veux acheter ?
+hsk1-021,1,都,dōu,1,"tous, tout (adverbe)",我们都是学生。,Wǒmen dōu shì xuésheng.,Nous sommes tous étudiants.
+hsk1-022,1,读,dú,2,"lire (à voix haute), étudier",我在读书。,Wǒ zài dú shū.,Je suis en train de lire.
+hsk1-023,1,对不起,duìbuqǐ,4-5-3,"pardon, désolé",对不起，我不认识他。,"Duìbuqǐ, wǒ bú rènshi tā.","Désolé, je ne le connais pas."
+hsk1-024,1,多,duō,1,"beaucoup, nombreux",商店里人很多。,Shāngdiàn li rén hěn duō.,Il y a beaucoup de monde dans le magasin.
+hsk1-025,1,多少,duōshao,1-5,combien,这个多少钱？,Zhège duōshao qián?,Combien ça coûte ?
+hsk1-026,1,儿子,érzi,2-5,fils,他儿子三岁。,Tā érzi sān suì.,Son fils a trois ans.
+hsk1-027,1,二,èr,4,deux,我二月去中国。,Wǒ èryuè qù Zhōngguó.,Je vais en Chine en février.
+hsk1-028,1,饭馆,fànguǎn,4-3,restaurant,我们在饭馆吃饭。,Wǒmen zài fànguǎn chī fàn.,Nous mangeons au restaurant.
+hsk1-029,1,飞机,fēijī,1-1,avion,我坐飞机去北京。,Wǒ zuò fēijī qù Běijīng.,Je vais à Pékin en avion.
+hsk1-030,1,分钟,fēnzhōng,1-1,minute (durée),我看了十分钟电视。,Wǒ kànle shí fēnzhōng diànshì.,J'ai regardé la télé pendant dix minutes.
+hsk1-031,1,高兴,gāoxìng,1-4,"content, heureux",认识你很高兴。,Rènshi nǐ hěn gāoxìng.,Enchanté(e) de te connaître.
+hsk1-032,1,个,gè,4,classificateur général,我有一个儿子。,Wǒ yǒu yí ge érzi.,J'ai un fils.
+hsk1-033,1,工作,gōngzuò,1-4,travail ; travailler,你在哪儿工作？,Nǐ zài nǎr gōngzuò?,Où travailles-tu ?
+hsk1-034,1,狗,gǒu,3,chien,我喜欢狗。,Wǒ xǐhuan gǒu.,J'aime les chiens.
+hsk1-035,1,汉语,Hànyǔ,4-3,chinois (la langue),我学习汉语。,Wǒ xuéxí Hànyǔ.,J'étudie le chinois.
+hsk1-036,1,好,hǎo,3,"bien, bon",你好！,Nǐ hǎo!,Bonjour !
+hsk1-037,1,喝,hē,1,boire,你想喝什么？,Nǐ xiǎng hē shénme?,Que veux-tu boire ?
+hsk1-038,1,和,hé,2,"et, avec",我和朋友去商店。,Wǒ hé péngyou qù shāngdiàn.,Je vais au magasin avec un ami.
+hsk1-039,1,很,hěn,3,très,今天很热。,Jīntiān hěn rè.,Il fait très chaud aujourd'hui.
+hsk1-040,1,后面,hòumian,4-5,derrière,学校在医院后面。,Xuéxiào zài yīyuàn hòumian.,L'école est derrière l'hôpital.
+hsk1-041,1,回,huí,2,"rentrer, retourner",我回家了。,Wǒ huí jiā le.,Je suis rentré(e) à la maison.
+hsk1-042,1,会,huì,4,"savoir (faire), pouvoir",你会说汉语吗？,Nǐ huì shuō Hànyǔ ma?,Tu sais parler chinois ?
+hsk1-043,1,火车站,huǒchēzhàn,3-1-4,gare,火车站在哪儿？,Huǒchēzhàn zài nǎr?,Où est la gare ?
+hsk1-044,1,几,jǐ,3,combien (petit nombre) ; quelques,现在几点？,Xiànzài jǐ diǎn?,Quelle heure est-il ?
+hsk1-045,1,家,jiā,1,"maison, famille ; classificateur des commerces",我家有四个人。,Wǒ jiā yǒu sì ge rén.,Nous sommes quatre dans ma famille.
+hsk1-046,1,叫,jiào,4,s'appeler ; appeler,你叫什么名字？,Nǐ jiào shénme míngzi?,Comment t'appelles-tu ?
+hsk1-047,1,今天,jīntiān,1-1,aujourd'hui,今天星期一。,Jīntiān xīngqīyī.,"Aujourd'hui, c'est lundi."
+hsk1-048,1,九,jiǔ,3,neuf,我九点去学校。,Wǒ jiǔ diǎn qù xuéxiào.,Je vais à l'école à neuf heures.
+hsk1-049,1,开,kāi,1,ouvrir ; conduire,他开出租车。,Tā kāi chūzūchē.,Il est chauffeur de taxi.
+hsk1-050,1,看,kàn,4,"regarder, lire",我喜欢看书。,Wǒ xǐhuan kàn shū.,J'aime lire.
+hsk1-051,1,看见,kànjiàn,4-4,"voir, apercevoir",你看见我的猫了吗？,Nǐ kànjiàn wǒ de māo le ma?,Tu as vu mon chat ?
+hsk1-052,1,块,kuài,4,yuan (à l'oral) ; morceau,这个杯子十块钱。,Zhège bēizi shí kuài qián.,Cette tasse coûte dix yuans.
+hsk1-053,1,来,lái,2,venir,你什么时候来？,Nǐ shénme shíhou lái?,Quand viens-tu ?
+hsk1-054,1,老师,lǎoshī,3-1,professeur,王老师是中国人。,Wáng lǎoshī shì Zhōngguó rén.,Le professeur Wang est chinois.
+hsk1-055,1,了,le,5,"particule (action accomplie, changement)",我吃了。,Wǒ chī le.,J'ai mangé.
+hsk1-056,1,冷,lěng,3,froid,今天很冷。,Jīntiān hěn lěng.,Il fait très froid aujourd'hui.
+hsk1-057,1,里,lǐ,3,"dans, à l'intérieur",杯子里有茶。,Bēizi li yǒu chá.,Il y a du thé dans la tasse.
+hsk1-058,1,零,líng,2,zéro,现在是二零二六年。,Xiànzài shì èr líng èr liù nián.,Nous sommes en 2026.
+hsk1-059,1,六,liù,4,six,我女儿六岁。,Wǒ nǚ'ér liù suì.,Ma fille a six ans.
+hsk1-060,1,妈妈,māma,1-5,"maman, mère",妈妈在家。,Māma zài jiā.,Maman est à la maison.
+hsk1-061,1,吗,ma,5,particule interrogative,你是学生吗？,Nǐ shì xuésheng ma?,Es-tu étudiant(e) ?
+hsk1-062,1,买,mǎi,3,acheter,我想买苹果。,Wǒ xiǎng mǎi píngguǒ.,Je veux acheter des pommes.
+hsk1-063,1,猫,māo,1,chat,我喜欢猫。,Wǒ xǐhuan māo.,J'aime les chats.
+hsk1-064,1,没,méi,2,ne pas (avoir) ; ne pas (au passé),我没有钱。,Wǒ méiyǒu qián.,Je n'ai pas d'argent.
+hsk1-065,1,没关系,méi guānxi,2-1-5,ce n'est pas grave,——对不起！——没关系。,— Duìbuqǐ! — Méi guānxi.,— Pardon ! — Ce n'est pas grave.
+hsk1-066,1,米饭,mǐfàn,3-4,riz (cuit),我想吃米饭。,Wǒ xiǎng chī mǐfàn.,Je veux manger du riz.
+hsk1-067,1,名字,míngzi,2-5,"nom, prénom",这是我朋友的名字。,Zhè shì wǒ péngyou de míngzi.,C'est le nom de mon ami.
+hsk1-068,1,明天,míngtiān,2-1,demain,明天见！,Míngtiān jiàn!,À demain !
+hsk1-069,1,哪,nǎ,3,"quel, lequel",你是哪国人？,Nǐ shì nǎ guó rén?,De quel pays es-tu ?
+hsk1-070,1,那,nà,4,"cela, ce…-là",那是我的猫。,Nà shì wǒ de māo.,"Ça, c'est mon chat."
+hsk1-071,1,呢,ne,5,particule (et toi ? ; action en cours),我很好，你呢？,"Wǒ hěn hǎo, nǐ ne?","Je vais bien, et toi ?"
+hsk1-072,1,能,néng,2,"pouvoir (capacité, permission)",我明天能来。,Wǒ míngtiān néng lái.,Je peux venir demain.
+hsk1-073,1,你,nǐ,3,"tu, toi",你好吗？,Nǐ hǎo ma?,Comment vas-tu ?
+hsk1-074,1,年,nián,2,"année, an",我在中国住了一年。,Wǒ zài Zhōngguó zhùle yì nián.,J'ai habité un an en Chine.
+hsk1-075,1,女儿,nǚ'ér,3-2,fille (enfant),我女儿喜欢猫。,Wǒ nǚ'ér xǐhuan māo.,Ma fille aime les chats.
+hsk1-076,1,朋友,péngyou,2-5,"ami, amie",他是我的好朋友。,Tā shì wǒ de hǎo péngyou.,C'est un bon ami à moi.
+hsk1-077,1,漂亮,piàoliang,4-5,"joli, beau",她很漂亮。,Tā hěn piàoliang.,Elle est très jolie.
+hsk1-078,1,苹果,píngguǒ,2-3,pomme,我买了五个苹果。,Wǒ mǎile wǔ ge píngguǒ.,J'ai acheté cinq pommes.
+hsk1-079,1,七,qī,1,sept,我七点吃饭。,Wǒ qī diǎn chī fàn.,Je mange à sept heures.
+hsk1-080,1,前面,qiánmiàn,2-4,devant,商店在学校前面。,Shāngdiàn zài xuéxiào qiánmiàn.,Le magasin est devant l'école.
+hsk1-081,1,钱,qián,2,argent,你有钱吗？,Nǐ yǒu qián ma?,As-tu de l'argent ?
+hsk1-082,1,请,qǐng,3,s'il vous plaît ; inviter,请坐！,Qǐng zuò!,"Asseyez-vous, je vous en prie !"
+hsk1-083,1,去,qù,4,aller,你去哪儿？,Nǐ qù nǎr?,Où vas-tu ?
+hsk1-084,1,热,rè,4,chaud,今天太热了！,Jīntiān tài rè le!,Il fait trop chaud aujourd'hui !
+hsk1-085,1,人,rén,2,"personne, gens",我是法国人。,Wǒ shì Fǎguó rén.,Je suis français(e).
+hsk1-086,1,认识,rènshi,4-5,connaître (quelqu'un),我认识他。,Wǒ rènshi tā.,Je le connais.
+hsk1-087,1,日,rì,4,jour (date) ; soleil,今天几月几日？,Jīntiān jǐ yuè jǐ rì?,Quelle est la date d'aujourd'hui ?
+hsk1-088,1,三,sān,1,trois,我学了三年汉语。,Wǒ xuéle sān nián Hànyǔ.,J'ai étudié le chinois pendant trois ans.
+hsk1-089,1,商店,shāngdiàn,1-4,magasin,商店里有很多东西。,Shāngdiàn li yǒu hěn duō dōngxi.,Il y a beaucoup de choses dans le magasin.
+hsk1-090,1,上,shàng,4,"sur, dessus ; monter",书在桌子上。,Shū zài zhuōzi shang.,Le livre est sur la table.
+hsk1-091,1,上午,shàngwǔ,4-3,matinée (avant midi),我上午工作。,Wǒ shàngwǔ gōngzuò.,Je travaille le matin.
+hsk1-092,1,少,shǎo,3,"peu, peu nombreux",商店里人很少。,Shāngdiàn li rén hěn shǎo.,Il y a peu de monde dans le magasin.
+hsk1-093,1,什么,shénme,2-5,"quoi, quel",这是什么？,Zhè shì shénme?,Qu'est-ce que c'est ?
+hsk1-094,1,十,shí,2,dix,我有十块钱。,Wǒ yǒu shí kuài qián.,J'ai dix yuans.
+hsk1-095,1,时候,shíhou,2-5,moment ; quand (……的时候),你什么时候回家？,Nǐ shénme shíhou huí jiā?,Quand rentres-tu à la maison ?
+hsk1-096,1,是,shì,4,être (c'est),我是学生。,Wǒ shì xuésheng.,Je suis étudiant(e).
+hsk1-097,1,书,shū,1,livre,这本书很好。,Zhè běn shū hěn hǎo.,Ce livre est très bien.
+hsk1-098,1,谁,shéi,2,qui,他是谁？,Tā shì shéi?,Qui est-ce ?
+hsk1-099,1,水,shuǐ,3,eau,我想喝水。,Wǒ xiǎng hē shuǐ.,Je veux boire de l'eau.
+hsk1-100,1,水果,shuǐguǒ,3-3,fruit,你喜欢吃什么水果？,Nǐ xǐhuan chī shénme shuǐguǒ?,Quels fruits aimes-tu ?
+hsk1-101,1,睡觉,shuìjiào,4-4,"dormir, se coucher",我十点睡觉。,Wǒ shí diǎn shuìjiào.,Je me couche à dix heures.
+hsk1-102,1,说话,shuōhuà,1-4,parler,他在和老师说话。,Tā zài hé lǎoshī shuōhuà.,Il parle avec le professeur.
+hsk1-103,1,四,sì,4,quatre,我四月去北京。,Wǒ sìyuè qù Běijīng.,Je vais à Pékin en avril.
+hsk1-104,1,岁,suì,4,an (âge),你几岁？,Nǐ jǐ suì?,Quel âge as-tu ? (à un enfant)
+hsk1-105,1,他,tā,1,"il, lui",他是我爸爸。,Tā shì wǒ bàba.,C'est mon père.
+hsk1-106,1,她,tā,1,elle,她是我的老师。,Tā shì wǒ de lǎoshī.,C'est ma professeure.
+hsk1-107,1,太,tài,4,trop,这个太大了。,Zhège tài dà le.,C'est trop grand.
+hsk1-108,1,天气,tiānqì,1-4,temps (météo),今天天气怎么样？,Jīntiān tiānqì zěnmeyàng?,Quel temps fait-il aujourd'hui ?
+hsk1-109,1,听,tīng,1,écouter,请听我说。,Qǐng tīng wǒ shuō.,"Écoute-moi, s'il te plaît."
+hsk1-110,1,同学,tóngxué,2-2,camarade de classe,他是我的同学。,Tā shì wǒ de tóngxué.,C'est mon camarade de classe.
+hsk1-111,1,喂,wèi,4,allô ; hé !,喂，你好！,"Wéi, nǐ hǎo!","Allô, bonjour ! (au téléphone, on dit souvent wéi)"
+hsk1-112,1,我,wǒ,3,"je, moi",我叫小明。,Wǒ jiào Xiǎomíng.,Je m'appelle Xiaoming.
+hsk1-113,1,我们,wǒmen,3-5,nous,我们是朋友。,Wǒmen shì péngyou.,Nous sommes amis.
+hsk1-114,1,五,wǔ,3,cinq,我五点回家。,Wǒ wǔ diǎn huí jiā.,Je rentre à cinq heures.
+hsk1-115,1,喜欢,xǐhuan,3-5,"aimer (bien), apprécier",我喜欢喝茶。,Wǒ xǐhuan hē chá.,J'aime boire du thé.
+hsk1-116,1,下,xià,4,sous ; descendre ; prochain,猫在椅子下面。,Māo zài yǐzi xiàmian.,Le chat est sous la chaise.
+hsk1-117,1,下午,xiàwǔ,4-3,après-midi,下午见！,Xiàwǔ jiàn!,À cet après-midi !
+hsk1-118,1,下雨,xià yǔ,4-3,pleuvoir,明天会下雨。,Míngtiān huì xià yǔ.,Il va pleuvoir demain.
+hsk1-119,1,先生,xiānsheng,1-5,monsieur ; mari,王先生在家吗？,Wáng xiānsheng zài jiā ma?,Monsieur Wang est-il chez lui ?
+hsk1-120,1,现在,xiànzài,4-4,maintenant,你现在在哪儿？,Nǐ xiànzài zài nǎr?,Où es-tu maintenant ?
+hsk1-121,1,想,xiǎng,3,"vouloir, avoir envie ; penser à",我想去中国。,Wǒ xiǎng qù Zhōngguó.,Je veux aller en Chine.
+hsk1-122,1,小,xiǎo,3,petit,我的狗很小。,Wǒ de gǒu hěn xiǎo.,Mon chien est petit.
+hsk1-123,1,小姐,xiǎojiě,3-3,mademoiselle,李小姐，你好！,"Lǐ xiǎojiě, nǐ hǎo!","Bonjour, mademoiselle Li !"
+hsk1-124,1,些,xiē,1,"quelques (这些, 那些, 一些)",这些是我的书。,Zhèxiē shì wǒ de shū.,Ce sont mes livres.
+hsk1-125,1,写,xiě,3,écrire,你会写这个字吗？,Nǐ huì xiě zhège zì ma?,Sais-tu écrire ce caractère ?
+hsk1-126,1,谢谢,xièxie,4-5,merci,谢谢你！,Xièxie nǐ!,Merci à toi !
+hsk1-127,1,星期,xīngqī,1-1,semaine,今天星期几？,Jīntiān xīngqī jǐ?,Quel jour de la semaine sommes-nous ?
+hsk1-128,1,学生,xuésheng,2-5,"étudiant(e), élève",他们都是学生。,Tāmen dōu shì xuésheng.,Ils sont tous étudiants.
+hsk1-129,1,学习,xuéxí,2-2,"étudier, apprendre",我在学习汉语。,Wǒ zài xuéxí Hànyǔ.,J'apprends le chinois.
+hsk1-130,1,学校,xuéxiào,2-4,école,我们的学校很大。,Wǒmen de xuéxiào hěn dà.,Notre école est très grande.
+hsk1-131,1,一,yī,1,un,我有一个女儿。,Wǒ yǒu yí ge nǚ'ér.,J'ai une fille.
+hsk1-132,1,衣服,yīfu,1-5,vêtement,我想买衣服。,Wǒ xiǎng mǎi yīfu.,Je veux acheter des vêtements.
+hsk1-133,1,医生,yīshēng,1-1,médecin,她是医生。,Tā shì yīshēng.,Elle est médecin.
+hsk1-134,1,医院,yīyuàn,1-4,hôpital,他在医院工作。,Tā zài yīyuàn gōngzuò.,Il travaille à l'hôpital.
+hsk1-135,1,椅子,yǐzi,3-5,chaise,请坐在椅子上。,Qǐng zuò zài yǐzi shang.,"Asseyez-vous sur la chaise, s'il vous plaît."
+hsk1-136,1,有,yǒu,3,avoir ; il y a,我有很多朋友。,Wǒ yǒu hěn duō péngyou.,J'ai beaucoup d'amis.
+hsk1-137,1,月,yuè,4,mois ; lune,现在是几月？,Xiànzài shì jǐ yuè?,On est en quel mois ?
+hsk1-138,1,再见,zàijiàn,4-4,au revoir,老师，再见！,"Lǎoshī, zàijiàn!","Au revoir, professeur !"
+hsk1-139,1,在,zài,4,"être à, se trouver ; en train de",我在家。,Wǒ zài jiā.,Je suis à la maison.
+hsk1-140,1,怎么,zěnme,3-5,comment,这个字怎么读？,Zhège zì zěnme dú?,Comment se lit ce caractère ?
+hsk1-141,1,怎么样,zěnmeyàng,3-5-4,comment (est-ce) ? ça va ?,这个饭馆怎么样？,Zhège fànguǎn zěnmeyàng?,Comment est ce restaurant ?
+hsk1-142,1,这,zhè,4,"ceci, ce…-ci",这是我的朋友。,Zhè shì wǒ de péngyou.,Voici mon ami.
+hsk1-143,1,中国,Zhōngguó,1-2,Chine,中国很大。,Zhōngguó hěn dà.,La Chine est très grande.
+hsk1-144,1,中午,zhōngwǔ,1-3,midi,中午我们去饭馆吃饭。,Zhōngwǔ wǒmen qù fànguǎn chī fàn.,"À midi, nous allons manger au restaurant."
+hsk1-145,1,住,zhù,4,habiter,你住在哪儿？,Nǐ zhù zài nǎr?,Où habites-tu ?
+hsk1-146,1,桌子,zhuōzi,1-5,"table, bureau",桌子上有一本书。,Zhuōzi shang yǒu yì běn shū.,Il y a un livre sur la table.
+hsk1-147,1,字,zì,4,caractère (écrit),这是什么字？,Zhè shì shénme zì?,Quel est ce caractère ?
+hsk1-148,1,昨天,zuótiān,2-1,hier,昨天是星期天。,Zuótiān shì xīngqītiān.,"Hier, c'était dimanche."
+hsk1-149,1,坐,zuò,4,s'asseoir ; prendre (un transport),他们坐火车去北京。,Tāmen zuò huǒchē qù Běijīng.,Ils vont à Pékin en train.
+hsk1-150,1,做,zuò,4,faire,你在做什么？,Nǐ zài zuò shénme?,Qu'est-ce que tu fais ?
