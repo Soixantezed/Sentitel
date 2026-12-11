@@ -84,3 +84,9 @@ Références à consulter selon le sujet :
 ## Préférences
 ## Journal des séances
 ```
+
+## 6. Page audio de la leçon
+Chaque leçon a sa page dans `audio/` (ex. `audio/L03-initiales.html`), publiée en artifact claude.ai.
+Les sons sont des MP3 de la voix neuronale Microsoft Xiaoxiao, générés avec
+`python3 audio/generer_mp3.py "汉字" ...` (fichiers `audio/mp3/<sha1[:10]>.mp3`) ; la page contient
+`const AUDIO={texte: fichier}` et retombe sur la voix du téléphone s'il manque un son.

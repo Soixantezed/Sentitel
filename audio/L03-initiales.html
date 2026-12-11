@@ -55,11 +55,7 @@ button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 <button id="slow" class="on" type="button">Lente</button>
 <button id="norm" type="button">Normale</button>
 </div>
-<div class="vbox"><label for="vsel">Voix :</label> <select id="vsel"><option>Chargement…</option></select>
-<details><summary>Avoir une voix plus naturelle</summary><p>La page choisit toute seule la meilleure voix chinoise de ton appareil, mais certaines sont bien meilleures :</p><ul>
-<li><b>Ordinateur</b> : ouvre la page dans <b>Microsoft Edge</b> et choisis « Microsoft Xiaoxiao Online (Natural) » ou « Yunxi » : ce sont des voix neuronales très nettes. Dans Chrome, prends « Google 普通话 ».</li>
-<li><b>iPhone / iPad</b> : Réglages → Accessibilité → Contenu énoncé → Voix → Chinois (Chine continentale) → télécharge une voix <b>« Premium »</b> ou <b>« Améliorée »</b> (Lilian, Yu-shu, Tingting), puis recharge la page.</li>
-<li><b>Android</b> : installe « Services vocaux Google », puis Paramètres → Synthèse vocale → Chinois → télécharge la voix <b>haute qualité</b>.</li></ul></details></div>
+<p class="soft vnote">🔊 Voix : enregistrements de la voix neuronale Microsoft Xiaoxiao (mandarin standard). La voix du téléphone ne sert que s'il manque un son.</p>
 <div class="warn" id="warn">Pas de voix chinoise trouvée sur cet appareil. Pour en ajouter une : <b>iPhone</b> Réglages → Accessibilité → Contenu énoncé → Voix → Chinois (Mandarin) ; <b>Android</b> Paramètres → Synthèse vocale → Langue → Chinois.</div>
 <div class="fig"><svg id="svg" role="img" aria-label="Test de la feuille : la feuille reste droite pour b, d, g et se plie avec le souffle pour p, t, k"></svg></div>
 <div class="legend"><span><i style="background:var(--no)"></i>sans souffle : b d g (≈ « p t k » français, tout doux)</span><span><i style="background:var(--yes)"></i>avec souffle : p t k (un « h » d'air juste après)</span><span><i style="background:var(--oth)"></i>comme en français, sauf h</span></div>
@@ -117,7 +113,9 @@ function pickVoice(){const vs=speechSynthesis.getVoices(),zh=vs.filter(x=>/^(zh|
   sel.onchange=()=>{voice=zh.find(x=>x.name===sel.value)||voice;try{localStorage.setItem('zhVoice',voice.name)}catch(e){};say('你好，谢谢！')}}
  $('warn').style.display=(vs.length&&!voice)?'block':'none'}
 if('speechSynthesis'in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}else $('warn').style.display='block';
-function say(txt){if(!('speechSynthesis'in window))return;
+const AUDIO={"个": "f7b2a6ee68.mp3", "他": "e31b569a0f.mp3", "他看。": "5256808682.mp3", "你": "5630b886f9.mp3", "你好，谢谢！": "ede420c67c.mp3", "八": "2142fb62fd.mp3", "六": "3d72c724e0.mp3", "多": "451b1366af.mp3", "大": "0889c34972.mp3", "大狗": "cb1328efba.mp3", "好": "27e4fe4c3f.mp3", "妈妈": "7d3b2b0ebc.mp3", "开": "b4217093bc.mp3", "很冷": "dc636314f7.mp3", "朋友": "d490b5fd60.mp3", "朋友来。": "6780163bca.mp3", "爸爸": "c86d164500.mp3", "狗": "2fcbe72fbf.mp3", "看": "5f386ebdbb.mp3", "苹果": "b38d961e70.mp3", "飞机": "0cb0206b42.mp3"};let _aud=null;
+function say(t,x){const f=AUDIO[t];if(f&&!(typeof mode!=='undefined'&&mode==='tone')){try{if(_aud)_aud.pause();_aud=new Audio('mp3/'+f);_aud.playbackRate=rate<1?0.75:1;_aud.play().catch(()=>sayTTS(t,x));return}catch(e){}}sayTTS(t,x)}
+function sayTTS(txt){if(!('speechSynthesis'in window))return;
  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang=voice?voice.lang:'zh-CN';if(voice)u.voice=voice;u.rate=rate;speechSynthesis.speak(u)}catch(e){}}
 function flash(el){el.classList.add('play');setTimeout(()=>el.classList.remove('play'),700)}
 function bind(box,list){box.onclick=e=>{const b=e.target.closest('.c');if(!b)return;flash(b);say(list[b.dataset.i].h)}}
