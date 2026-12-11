@@ -39,6 +39,7 @@ button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .quiz{background:var(--card);border-radius:18px;padding:20px}
 #res{min-height:28px;font-weight:600;font-size:18px}
 #score{color:var(--soft)}
+.vbox{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:12px 0}.vbox select{font:inherit;font-size:16px;min-height:44px;padding:6px 10px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}.vbox details{flex-basis:100%;background:var(--card);border-radius:12px;padding:10px 14px}.vbox summary{cursor:pointer;font-weight:600;min-height:28px}.vbox ul{margin:6px 0;padding-left:20px}
 @media(prefers-reduced-motion:reduce){.c.play{box-shadow:none}}
 </style>
 </head>
@@ -54,6 +55,11 @@ button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 <button id="mVoice" class="on" type="button">Voix</button>
 <button id="mTone" type="button">Mélodie du ton</button>
 </div>
+<div class="vbox"><label for="vsel">Voix :</label> <select id="vsel"><option>Chargement…</option></select>
+<details><summary>Avoir une voix plus naturelle</summary><p>La page choisit toute seule la meilleure voix chinoise de ton appareil, mais certaines sont bien meilleures :</p><ul>
+<li><b>Ordinateur</b> : ouvre la page dans <b>Microsoft Edge</b> et choisis « Microsoft Xiaoxiao Online (Natural) » ou « Yunxi » : ce sont des voix neuronales très nettes. Dans Chrome, prends « Google 普通话 ».</li>
+<li><b>iPhone / iPad</b> : Réglages → Accessibilité → Contenu énoncé → Voix → Chinois (Chine continentale) → télécharge une voix <b>« Premium »</b> ou <b>« Améliorée »</b> (Lilian, Yu-shu, Tingting), puis recharge la page.</li>
+<li><b>Android</b> : installe « Services vocaux Google », puis Paramètres → Synthèse vocale → Chinois → télécharge la voix <b>haute qualité</b>.</li></ul></details></div>
 <div class="warn" id="warn">Pas de voix chinoise trouvée sur cet appareil. Le mode « Mélodie du ton » marche quand même.
 Pour ajouter une voix : <b>iPhone</b> Réglages → Accessibilité → Contenu énoncé → Voix → Chinois (Mandarin) ; <b>Android</b> Paramètres → Synthèse vocale → Langue → Chinois.</div>
 <div class="fig" id="fig"><svg id="svg" role="img" aria-label="Courbes de hauteur des quatre tons sur une échelle de 1 à 5"></svg></div>
@@ -99,8 +105,13 @@ const col=t=>`var(--t${t})`;
 let rate=0.6,mode='voice',voice=null,ac=null,cur=null,ok=0,n=0;
 const $=id=>document.getElementById(id);
 
-function pickVoice(){const v=speechSynthesis.getVoices();voice=v.find(x=>/zh[-_]CN/i.test(x.lang))||v.find(x=>/^zh/i.test(x.lang))||null;
- $('warn').style.display=(v.length&&!voice)?'block':'none'}
+function rank(x){const n=x.name;return (/Natural|Neural|Online/i.test(n)?50:0)+(/Premium/i.test(n)?40:0)+(/Enhanced|Amélior/i.test(n)?30:0)+(/Google/i.test(n)?20:0)+(/zh[-_]CN|cmn/i.test(x.lang)?10:0)-(/TW/i.test(x.lang)?15:0)}
+function pickVoice(){const vs=speechSynthesis.getVoices(),zh=vs.filter(x=>/^(zh|cmn)/i.test(x.lang)&&!/HK|yue/i.test(x.lang+x.name)).sort((a,b)=>rank(b)-rank(a));
+ let saved='';try{saved=localStorage.getItem('zhVoice')||''}catch(e){}
+ voice=zh.find(x=>x.name===saved)||zh[0]||null;
+ const sel=document.getElementById('vsel');if(sel){sel.innerHTML=zh.map(x=>`<option${x===voice?' selected':''}>${x.name.replace(/[<&]/g,'')}</option>`).join('')||'<option>Aucune voix chinoise</option>';
+  sel.onchange=()=>{voice=zh.find(x=>x.name===sel.value)||voice;try{localStorage.setItem('zhVoice',voice.name)}catch(e){};say('你好，谢谢！')}}
+ $('warn').style.display=(vs.length&&!voice)?'block':'none'}
 if('speechSynthesis'in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}else $('warn').style.display='block';
 
 function hum(t){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();

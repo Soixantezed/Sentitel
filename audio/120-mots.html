@@ -46,6 +46,7 @@ button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .warn{display:none;background:light-dark(#fff3e0,#2b2112);border-radius:12px;padding:12px 16px;margin-top:12px}
 table{border-collapse:collapse;width:100%;max-width:760px}td{padding:8px 10px;border-bottom:1px solid var(--line)}
 @media(max-width:600px){.gauge{grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;padding:10px}}
+.vbox{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:12px 0}.vbox select{font:inherit;font-size:16px;min-height:44px;padding:6px 10px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}.vbox details{flex-basis:100%;background:var(--card);border-radius:12px;padding:10px 14px}.vbox summary{cursor:pointer;font-weight:600;min-height:28px}.vbox ul{margin:6px 0;padding-left:20px}
 @media(prefers-reduced-motion:reduce){.gauge span{transition:none}.c.play{box-shadow:none}}
 </style>
 </head>
@@ -55,6 +56,11 @@ table{border-collapse:collapse;width:100%;max-width:760px}td{padding:8px 10px;bo
 <p class="soft">Ce sont les mots qui reviennent dans presque toutes les phrases. Touche un caractère pour l'entendre, et coche les mots que tu connais : la jauge se remplit.</p>
 <div class="gauge" id="gauge" aria-hidden="true"></div>
 <div class="count" id="count"></div>
+<div class="vbox"><label for="vsel">Voix :</label> <select id="vsel"><option>Chargement…</option></select>
+<details><summary>Avoir une voix plus naturelle</summary><p>La page choisit toute seule la meilleure voix chinoise de ton appareil, mais certaines sont bien meilleures :</p><ul>
+<li><b>Ordinateur</b> : ouvre la page dans <b>Microsoft Edge</b> et choisis « Microsoft Xiaoxiao Online (Natural) » ou « Yunxi » : ce sont des voix neuronales très nettes. Dans Chrome, prends « Google 普通话 ».</li>
+<li><b>iPhone / iPad</b> : Réglages → Accessibilité → Contenu énoncé → Voix → Chinois (Chine continentale) → télécharge une voix <b>« Premium »</b> ou <b>« Améliorée »</b> (Lilian, Yu-shu, Tingting), puis recharge la page.</li>
+<li><b>Android</b> : installe « Services vocaux Google », puis Paramètres → Synthèse vocale → Chinois → télécharge la voix <b>haute qualité</b>.</li></ul></details></div>
 <div class="warn" id="warn">Pas de voix chinoise trouvée sur cet appareil. Pour en ajouter une : <b>iPhone</b> Réglages → Accessibilité → Contenu énoncé → Voix → Chinois (Mandarin) ; <b>Android</b> Paramètres → Synthèse vocale → Langue → Chinois.</div>
 <div class="bar" role="group" aria-label="Réglages">
 <button id="hf" type="button">Cacher le français</button>
@@ -79,7 +85,13 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 let known={};try{known=JSON.parse(localStorage.getItem('mots120')||'{}')}catch(e){}
 let filt=-1,only=false,rate=0.6,voice=null;
 const all=[];DATA.g.forEach((g,gi)=>g.mots.forEach(m=>all.push({...m,gi})));
-function pickVoice(){const v=speechSynthesis.getVoices();voice=v.find(x=>/zh[-_]CN/i.test(x.lang))||v.find(x=>/^zh/i.test(x.lang))||null;$('warn').style.display=(v.length&&!voice)?'block':'none'}
+function rank(x){const n=x.name;return (/Natural|Neural|Online/i.test(n)?50:0)+(/Premium/i.test(n)?40:0)+(/Enhanced|Amélior/i.test(n)?30:0)+(/Google/i.test(n)?20:0)+(/zh[-_]CN|cmn/i.test(x.lang)?10:0)-(/TW/i.test(x.lang)?15:0)}
+function pickVoice(){const vs=speechSynthesis.getVoices(),zh=vs.filter(x=>/^(zh|cmn)/i.test(x.lang)&&!/HK|yue/i.test(x.lang+x.name)).sort((a,b)=>rank(b)-rank(a));
+ let saved='';try{saved=localStorage.getItem('zhVoice')||''}catch(e){}
+ voice=zh.find(x=>x.name===saved)||zh[0]||null;
+ const sel=document.getElementById('vsel');if(sel){sel.innerHTML=zh.map(x=>`<option${x===voice?' selected':''}>${x.name.replace(/[<&]/g,'')}</option>`).join('')||'<option>Aucune voix chinoise</option>';
+  sel.onchange=()=>{voice=zh.find(x=>x.name===sel.value)||voice;try{localStorage.setItem('zhVoice',voice.name)}catch(e){};say('你好，谢谢！')}}
+ $('warn').style.display=(vs.length&&!voice)?'block':'none'}
 if('speechSynthesis'in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}else $('warn').style.display='block';
 function say(t){if(!('speechSynthesis'in window))return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=voice?voice.lang:'zh-CN';if(voice)u.voice=voice;u.rate=rate;speechSynthesis.speak(u)}catch(e){}}
 function save(){try{localStorage.setItem('mots120',JSON.stringify(known))}catch(e){}}
